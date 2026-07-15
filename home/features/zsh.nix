@@ -5,7 +5,14 @@
     enable = true;
     enableCompletion = true;
     autosuggestion.enable = true;
-    syntaxHighlighting.enable = true;
+    syntaxHighlighting = {
+      enable = true;
+      styles = {
+        command = "fg=green";
+        unknown-token = "fg=red";
+        builtin = "fg=yellow";
+      };
+    };
 
     history = {
       size = 5000;

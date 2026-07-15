@@ -3,6 +3,6 @@
 {
   xdg.configFile = {
     "ghostty/config".source = ./config;
-    "ghostty/themes/catppuccin-mocha".source = ./themes/catppuccin-mocha;
+    "ghostty/themes/grayscale".source = ./themes/grayscale;
   };
 }

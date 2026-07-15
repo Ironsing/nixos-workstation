@@ -1,16 +1,16 @@
 * {
-    background: #1e1e2e;
-    foreground: #cdd6f4;
-    select: #585b70;
+    background: #1e1e1e;
+    foreground: #d4d4d4;
+    select: #4a4a4a;
 
-    pink: #f5c2e7;
-    purple: #cba6f7;
-    red: #f38ba8;
-    orange: #fab387;
-    yellow: #f9e2af;
-    green: #a6e3a1;
-    blue: #89b4fa;
-    gray: #45475a;
+    pink: #8a8a8a;
+    purple: #9a9a9a;
+    red: #6e6e6e;
+    orange: #7a7a7a;
+    yellow: #b0b0b0;
+    green: #5e5e5e;
+    blue: #808080;
+    gray: #2e2e2e;
 
     active-background: @select;
     urgent-background: @red;

@@ -12,10 +12,6 @@
     secureSocket = true;
     aggressiveResize = true;
 
-    plugins = with pkgs.tmuxPlugins; [
-      catppuccin
-    ];
-
     extraConfig = ''
       bind h split-window -h -c "#{pane_current_path}"
       bind v split-window -v -c "#{pane_current_path}"
@@ -25,28 +21,15 @@
       set -g renumber-windows on
       set -g terminal-overrides ",*:RGB"
 
-      set -g @catppuccin_flavor "mocha"
+      set -g status-style "bg=#1e1e1e,fg=#d4d4d4"
+      set -g status-left-style "bg=#1e1e1e,fg=#d4d4d4"
+      set -g status-right-style "bg=#1e1e1e,fg=#9a9a9a"
 
       set -g window-status-separator "|"
-
-      set -g @catppuccin_window_number_position "left"
-      set -g @catppuccin_window_current_number_color "#{@thm_mauve}"
-      set -g @catppuccin_window_current_number "#[bold]#I: #W  "
-      set -g @catppuccin_window_current_text ""
-
-      set -g @catppuccin_window_current_left_separator " "
-      set -g @catppuccin_window_current_middle_separator ""
-      set -g @catppuccin_window_current_right_separator ""
-
-      set -g @catppuccin_window_number_color "#{@thm_surface_0}"
-      set -g @catppuccin_window_number "#[fg=#{@thm_fg} bold]#I: #W  "
-      set -g @catppuccin_window_text ""
-
-      set -g @catppuccin_window_status_style "custom"
-
-      set -g @catppuccin_window_left_separator " "
-      set -g @catppuccin_window_middle_separator ""
-      set -g @catppuccin_window_right_separator ""
+      set -g window-status-style "bg=#1e1e1e,fg=#808080"
+      set -g window-status-current-style "bg=#4a4a4a,fg=#d4d4d4,bold"
+      set -g window-status-format "#I: #W"
+      set -g window-status-current-format "#I: #W"
     '';
   };
 }

@@ -5,8 +5,8 @@
     enable = true;
 
     theme = {
-      name = "Catppuccin-Mocha-Standard-Blue-Dark";
-      package = pkgs.catppuccin-gtk;
+      name = "Adwaita-dark";
+      package = pkgs.gnome-themes-extra;
     };
 
     gtk3.extraConfig = {

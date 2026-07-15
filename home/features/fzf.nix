@@ -4,7 +4,7 @@
   programs.fzf.enable = true;
 
   home.sessionVariables = {
-    FZF_DEFAULT_OPTS = " --color=bg+:#313244,bg:#1E1E2E,spinner:#F5E0DC,hl:#F38BA8 --color=fg:#CDD6F4,header:#F38BA8,info:#CBA6F7,pointer:#F5E0DC --color=marker:#B4BEFE,fg+:#CDD6F4,prompt:#CBA6F7,hl+:#F38BA8 --color=selected-bg:#45475A --color=border:#313244,label:#CDD6F4";
-    FZF_TAB_COLORS = "fg:#CDD6F4,bg:#1E1E2E,hl:#F38BA8,min-height=5";
+    FZF_DEFAULT_OPTS = " --color=bg+:#3a3a3a,bg:#1E1E1E,spinner:#cccccc,hl:#d4d4d4 --color=fg:#d4d4d4,header:#d4d4d4,info:#9a9a9a,pointer:#cccccc --color=marker:#b0b0b0,fg+:#d4d4d4,prompt:#9a9a9a,hl+:#d4d4d4 --color=selected-bg:#4a4a4a --color=border:#3a3a3a,label:#d4d4d4";
+    FZF_TAB_COLORS = "fg:#d4d4d4,bg:#1E1E1E,hl:#9a9a9a,min-height=5";
   };
 }
