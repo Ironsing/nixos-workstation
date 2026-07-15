@@ -20,5 +20,6 @@
     ./wlogout
     ./waybar
     ./zsh.nix
+    ./lazygit.nix
   ];
 }
