@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, pkgs-unstable, ... }:
 
 {
   home.packages = with pkgs; [
@@ -7,7 +7,7 @@
     discord
     spotify
     vscode # config is managed via settings sync, not home-manager
-    lunar-client
+    pkgs-unstable.lunar-client
     opencode
 
     # ─── Development ───────────────────────────────────────
