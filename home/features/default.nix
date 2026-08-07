@@ -17,6 +17,7 @@
     ./tmux.nix
     ./swaync
     ./rofi
+    ./ssh.nix
     ./wlogout
     ./waybar
     ./zsh.nix
