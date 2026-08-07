@@ -81,10 +81,10 @@
         "calendar": {
             "mode": "month",
             "format": {
-                "months": "<span color='#F5C2E7'><b>{}</b></span>",
-                "weekdays": "<span color='#89B4FA'><b>{}</b></span>",
-                "days": "<span color='#CDD6F4'><b>{}</b></span>",
-                "today": "<span color='#F9E2AF'><b>{}</b></span>"
+                "months": "<span color='#d4d4d4'><b>{}</b></span>",
+                "weekdays": "<span color='#808080'><b>{}</b></span>",
+                "days": "<span color='#d4d4d4'><b>{}</b></span>",
+                "today": "<span color='#ffffff'><b>{}</b></span>"
             }
         },
         "on-click": "swaync-client -t -sw"
