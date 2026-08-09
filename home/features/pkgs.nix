@@ -11,7 +11,6 @@
     opencode
 
     # ─── Development ───────────────────────────────────────
-    rustup
     nodejs
 
     # ─── Terminal / Shell Utilities ────────────────────────────
