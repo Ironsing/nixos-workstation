@@ -1,7 +1,6 @@
 { pkgs, pkgs-unstable, ... }:
 
 {
-  programs.oh-my-posh.enable = true;
   programs.zoxide.enable = true;
   home.packages = with pkgs; [
     # ─── Applications ───────────────────────────────────────────
@@ -10,7 +9,6 @@
     spotify
     vscode # config is managed via settings sync, not home-manager
     pkgs-unstable.lunar-client
-    ghostty
     nemo
 
     # ─── Development ───────────────────────────────────────
@@ -30,14 +28,6 @@
     zip
     unzip
     opencode
-
-    # ─── Hyprland / Wayland Core ───────────────────────────────
-    hyprlock
-    rofi
-    rofimoji
-    swaynotificationcenter
-    waybar
-    wlogout
 
     # ─── Clipboard ─────────────────────────────────────────────
     cliphist # clipboard history
