@@ -1,6 +1,8 @@
 { pkgs, pkgs-unstable, ... }:
 
 {
+  programs.oh-my-posh.enable = true;
+  programs.zoxide.enable = true;
   home.packages = with pkgs; [
     # ─── Applications ───────────────────────────────────────────
     firefox
@@ -17,6 +19,8 @@
     # ─── Terminal / Shell Utilities ────────────────────────────
     bat
     eza
+    fd
+    ripgrep
     tealdeer
     fastfetch
     pokemon-colorscripts

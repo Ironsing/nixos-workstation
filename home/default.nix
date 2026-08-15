@@ -9,7 +9,6 @@
 
   imports = [
     ./features/direnv.nix
-    ./features/enabled.nix
     ./features/fzf.nix
     ./features/git.nix
     ./features/ghostty
