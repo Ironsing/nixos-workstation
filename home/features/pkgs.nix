@@ -8,7 +8,8 @@
     spotify
     vscode # config is managed via settings sync, not home-manager
     pkgs-unstable.lunar-client
-    opencode
+    ghostty
+    nemo
 
     # ─── Development ───────────────────────────────────────
     nodejs
@@ -24,11 +25,10 @@
     tree
     zip
     unzip
+    opencode
 
     # ─── Hyprland / Wayland Core ───────────────────────────────
-    ghostty
     hyprlock
-    nemo
     rofi
     rofimoji
     swaynotificationcenter
