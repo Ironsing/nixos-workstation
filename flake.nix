@@ -25,6 +25,11 @@
         inherit system;
         config.allowUnfree = true;
       };
+
+      pkgs = import nixpkgs {
+        inherit system;
+        config.allowUnfree = true;
+      };
     in
     {
       nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
@@ -44,5 +49,14 @@
           }
         ];
       };
+
+      homeConfigurations.ironsing =
+        home-manager.lib.homeManagerConfiguration {
+          inherit pkgs;
+
+          modules = [
+            ./home/portable-default.nix
+          ];
+        };
     };
 }

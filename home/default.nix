@@ -12,7 +12,7 @@
     ./features/fzf.nix
     ./features/git.nix
     ./features/ghostty
-    ./features/pkgs.nix
+    ./features/pkgs
     ./features/jq.nix
     ./features/oh-my-posh
     ./features/gtk.nix
